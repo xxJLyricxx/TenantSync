@@ -15,4 +15,4 @@ if (!getApps().length) {
   });
 }
 
-export const db = admin.database();
+export const db: admin.database.Database = admin.database();
